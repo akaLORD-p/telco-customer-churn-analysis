@@ -176,7 +176,4 @@ The committed QA summary distinguishes recorded automated checks from the owner'
 
 The included Telco Customer Churn data is commonly distributed as an IBM sample dataset through public data repositories. Before publishing this repository publicly, verify the specific source page and its current license/redistribution terms, and retain the source's required attribution. Do not assume that public availability automatically grants redistribution rights. If redistribution is not permitted, remove the raw data from the public repository and provide instructions for obtaining it from the authorized source.
 
-## Contact
-
-Add your preferred professional contact details or portfolio link here before publishing.
 
