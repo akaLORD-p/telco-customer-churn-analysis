@@ -1,0 +1,10 @@
+Component,Specification
+Population,Eligible customers selected from the model-based targeting population
+Treatment Group,Customers receiving the predefined retention intervention
+Control Group,Customers receiving standard business operations
+Assignment,Randomized customer-level allocation
+Stratification,Churn risk tier and customer value tier
+Primary Outcome,Customer churn within the predefined observation horizon
+Secondary Outcomes,"Retained recurring revenue, intervention cost and incremental net value"
+Evaluation,Intent-to-treat comparison between groups
+Monitoring,"Treatment compliance, data quality, customer complaints and operational cost"

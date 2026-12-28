@@ -1,0 +1,100 @@
+{
+  "selected_model": "CatBoost baseline",
+  "selected_feature_set": "Original features only (19)",
+  "ablation_selection_rule": "one-standard-error rule; prefer the smallest feature set within one SE of the best mean AP",
+  "ablation_best_mean_ap": 0.6706234469304447,
+  "ablation_one_se_cutoff": 0.6599520499146152,
+  "feature_count": 19,
+  "feature_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "cv_average_precision_mean": 0.6697295678133858,
+  "cv_average_precision_std": 0.022159947612124836,
+  "raw_threshold_f2_oof": 0.2999999999999999,
+  "calibrated_threshold_equivalent": 0.14151901294665442,
+  "calibration_slope": 0.9856109737957769,
+  "calibration_intercept": -0.9676243889444921,
+  "test_probability_metrics": [
+    {
+      "Version": "Raw",
+      "Average Precision": 0.6653738300749134,
+      "ROC-AUC": 0.8460590560334804,
+      "Brier Score": 0.16317690281541833,
+      "Log Loss": 0.4832207388664314,
+      "ECE (quantile bins)": 0.14115482267717025
+    },
+    {
+      "Version": "Platt calibrated",
+      "Average Precision": 0.6653738300749134,
+      "ROC-AUC": 0.8460590560334804,
+      "Brier Score": 0.1350752611850905,
+      "Log Loss": 0.414396666500882,
+      "ECE (quantile bins)": 0.0145656075183865
+    }
+  ],
+  "test_operating_points": [
+    {
+      "Operating point": "Raw threshold 0.50",
+      "Threshold": 0.5,
+      "Precision": 0.5145299145299145,
+      "Recall": 0.8048128342245989,
+      "F1": 0.6277372262773723,
+      "F2": 0.7232099951946179,
+      "Flagged Share": 0.4151880766501065,
+      "TN": 751,
+      "FP": 284,
+      "FN": 73,
+      "TP": 301
+    },
+    {
+      "Operating point": "OOF-selected raw threshold",
+      "Threshold": 0.2999999999999999,
+      "Precision": 0.44155844155844154,
+      "Recall": 0.9090909090909091,
+      "F1": 0.5944055944055944,
+      "F2": 0.7502206531332745,
+      "Flagged Share": 0.5464868701206529,
+      "TN": 605,
+      "FP": 430,
+      "FN": 34,
+      "TP": 340
+    },
+    {
+      "Operating point": "Calibrated equivalent threshold",
+      "Threshold": 0.14151901294665442,
+      "Precision": 0.44155844155844154,
+      "Recall": 0.9090909090909091,
+      "F1": 0.5944055944055944,
+      "F2": 0.7502206531332745,
+      "Flagged Share": 0.5464868701206529,
+      "TN": 605,
+      "FP": 430,
+      "FN": 34,
+      "TP": 340
+    }
+  ],
+  "python": "3.14.0",
+  "pandas": "3.0.2",
+  "scikit_learn": "1.9.0",
+  "catboost": "1.2.10",
+  "test_set_caveat": "Historical split previously inspected in the original project; treat as revalidation, not pristine external validation.",
+  "temporal_caveat": "The source is cross-sectional and lacks timestamps/prediction horizon; prospective feature availability is not established."
+}

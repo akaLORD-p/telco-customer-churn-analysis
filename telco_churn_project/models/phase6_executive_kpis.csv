@@ -1,0 +1,8 @@
+Category,Metric,Value
+Model Performance,Test Average Precision,0.6653738300749134
+Model Performance,Test ROC-AUC,0.8460590560334804
+Calibration,Brier Score,0.1350752611850905
+Customer Targeting,Top 20% Churn Capture,0.5080213903743316
+Customer Targeting,Top 20% Lift,2.53830545757955
+Financial Exposure,Total Expected Monthly Exposure,27910.88310510468
+Campaign Simulation,Baseline Expected Net Value,7864.078214616309

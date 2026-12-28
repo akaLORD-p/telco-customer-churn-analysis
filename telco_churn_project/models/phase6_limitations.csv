@@ -1,0 +1,8 @@
+Area,Current Limitation,Potential Impact,Future Improvement
+Temporal Validation,The dataset is cross-sectional and does not establish a prediction timestamp.,Future churn prediction performance cannot be established.,Use timestamped customer snapshots and out-of-time validation.
+Prediction Horizon,"No explicit 30-day, 60-day or 90-day churn prediction horizon.",Probability estimates lack a defined future observation period.,Define churn labels using a fixed future prediction horizon.
+Customer-Level Financial Data,MonthlyCharges is used as a revenue proxy.,Contribution margin and true customer profitability are unavailable.,"Integrate revenue, service costs, and customer acquisition costs."
+Retention Effectiveness,No historical treatment and control outcomes.,Campaign effectiveness is assumed rather than observed.,Run randomized retention experiments.
+Probability Calibration,The Platt calibrator was fitted on the training OOF predictions.,OOF calibration diagnostics are not independent calibration estimates.,Use independent calibration and temporal validation datasets.
+Historical Test Set,The historical holdout was previously inspected during project development.,It is not a pristine external validation set.,"Evaluate on a new, untouched future cohort."
+Model Drift,No production monitoring data is available.,Changes in customer behavior may reduce model reliability.,"Monitor data drift, ranking performance and probability calibration."

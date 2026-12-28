@@ -1,0 +1,29 @@
+{
+  "project": "Telco Customer Churn",
+  "qa_scope": "GitHub portfolio packaging and notebook validation record",
+  "automated_validation_record": {
+    "source": "reports/revision_validation_summary.json",
+    "phases_1_to_5": {
+      "notebook_count": 5,
+      "notebooks_with_zero_recorded_execution_errors": 5,
+      "pytest": "7 passed",
+      "python_version_recorded": "3.13.5"
+    },
+    "phase_6": {
+      "notebook": "06_business_Impact_analysis_and_retention_strategy.ipynb",
+      "stored_code_cells": 44,
+      "stored_execution_errors": 0
+    }
+  },
+  "owner_confirmation": {
+    "all_six_notebooks_rerun_from_start": true,
+    "result": "User confirmed successful full rerun after latest revisions",
+    "verification_type": "User-reported; not independently re-executed during GitHub packaging"
+  },
+  "release_checks": {
+    "notebook_json_parse": "To be run before publication",
+    "secret_scan": "Manual review required",
+    "dataset_redistribution_rights": "Must be confirmed against the original source license",
+    "public_repository_license": "No code license added; choose one only if the owner intends to grant reuse rights"
+  }
+}

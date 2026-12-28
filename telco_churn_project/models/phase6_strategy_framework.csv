@@ -1,0 +1,6 @@
+Customer Segment,Priority,Proposed Action,Channel,Success Metric
+High Risk / High Value,Very High,"Personalized retention outreach, service issue resolution and tailored offers",Human-assisted / Dedicated support,Incremental retention and net value
+High Risk / Low Value,High,Low-cost automated communication and targeted service recommendations,Email / App / Automated messaging,Retention per intervention cost
+Low Risk / High Value,Medium,Proactive service monitoring and customer satisfaction initiatives,Customer success / Service monitoring,Long-term retention
+Low Risk / Low Value,Low,Standard customer communication and cost-efficient service,Automated communication,Operational efficiency
+Medium Risk,Monitoring,Periodic risk reassessment and monitoring of service signals,Automated monitoring,Risk migration and early detection

@@ -1,0 +1,18 @@
+{
+  "rows": 7043,
+  "columns": 21,
+  "duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "missing_totalcharges_before_imputation": 11,
+  "missing_totalcharges_with_nonzero_tenure": 0,
+  "phone_service_consistency_violations": 0,
+  "internet_addon_consistency_violations": 0,
+  "churn_rate": 0.2653698707936959,
+  "tenure_min": 0.0,
+  "tenure_max": 72.0,
+  "imputed_totalcharges_rows": 11,
+  "missing_totalcharges_after_imputation": 0,
+  "raw_file_sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+  "raw_rows": 7043,
+  "raw_columns": 21
+}

@@ -1,0 +1,7 @@
+Priority,Development Area,Objective
+1,Temporal Data Integration,Enable time-aware churn prediction
+2,Out-of-Time Validation,Measure prospective model performance
+3,Customer Profitability,Replace revenue proxies with contribution margin
+4,Retention Experimentation,Measure causal intervention effectiveness
+5,Model Monitoring,Detect data and model performance drift
+6,Deployment,Integrate prediction into retention workflows

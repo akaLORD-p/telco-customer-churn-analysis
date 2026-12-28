@@ -1,0 +1,56 @@
+{
+  "project": "Telco Customer Churn",
+  "validation_status": "PASS",
+  "canonical_notebooks": [
+    {
+      "notebook": "01_data_loading_and_audit.ipynb",
+      "valid_nbformat": true,
+      "code_cells": 5,
+      "executed_code_cells": 5,
+      "execution_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "02_exploratory_data_analysis.ipynb",
+      "valid_nbformat": true,
+      "code_cells": 7,
+      "executed_code_cells": 7,
+      "execution_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "03_feature_engineering_and_preprocessing.ipynb",
+      "valid_nbformat": true,
+      "code_cells": 6,
+      "executed_code_cells": 6,
+      "execution_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "04_model_exploration_and_benchmarking.ipynb",
+      "valid_nbformat": true,
+      "code_cells": 5,
+      "executed_code_cells": 5,
+      "execution_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "notebook": "05_model_validation_and_final_evaluation.ipynb",
+      "valid_nbformat": true,
+      "code_cells": 9,
+      "executed_code_cells": 9,
+      "execution_errors": 0,
+      "status": "PASS"
+    }
+  ],
+  "pytest_exit_code": 0,
+  "pytest_output": ".......                                                                  [100%]\n7 passed in 1.83s",
+  "raw_dataset_sha256_matches_audit": true,
+  "final_predictor_loads": true,
+  "final_predictor_probability_contract": "25 rows; finite probabilities; each row sums to 1",
+  "selected_model": "CatBoost baseline",
+  "selected_features": 19,
+  "raw_threshold": 0.3,
+  "calibrated_threshold": 0.14151901294665442,
+  "python": "3.13.5"
+}
